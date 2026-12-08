@@ -1,6 +1,10 @@
 # Rethinking Irregular Time Series Forecasting from the Perspective of Basis Functions
 
-Official PyTorch implementation of **DNBNet (Debiased Neural Basis Function Network)**.
+
+
+This is the official implementation of the AAAI'27 paper titled "Rethinking Irregular Time Series Forecasting from the Perspective of Basis Functions".
+"
+
 
 
 ## Overview
