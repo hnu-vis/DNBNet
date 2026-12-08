@@ -2,7 +2,7 @@
 
 
 
-This is the official implementation of the AAAI'27 paper titled "Rethinking Irregular Time Series Forecasting from the Perspective of Basis Functions".
+This is the official implementation of the AAAI'27 paper titled [**"Rethinking Irregular Time Series Forecasting from the Perspective of Basis Functions"**]([https://www.arxiv.org/abs/2508.01971](https://arxiv.org/abs/2608.17284))
 "
 
 
