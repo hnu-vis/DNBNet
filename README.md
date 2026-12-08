@@ -1,15 +1,12 @@
-# DNBNet
-
-## Rethinking Irregular Time Series Forecasting from the Perspective of Basis Functions
-
-**Rongwen Li, Changjian Chen**  
-**Accepted at AAAI 2027**
+# Rethinking Irregular Time Series Forecasting from the Perspective of Basis Functions
 
 Official PyTorch implementation of **DNBNet (Debiased Neural Basis Function Network)**.
 
-[Paper on OpenReview](https://openreview.net/forum?id=d7DQ7hMpdz) | [Code](https://github.com/hnu-vis/DNBNet)
 
 ## Overview
+
+<img width="1025" height="540" alt="image" src="https://github.com/user-attachments/assets/5df98016-9029-47f9-a9d1-a109bf631533" />
+
 
 DNBNet revisits irregular multivariate time series forecasting from the perspective of temporal basis functions. Nonuniform timestamp sampling can bias conventional basis-response estimates, while predefined basis functions may limit adaptability. DNBNet combines:
 
@@ -18,7 +15,6 @@ DNBNet revisits irregular multivariate time series forecasting from the perspect
 - **Multi-scale response extraction:** masked average pooling and mass-aware fusion across scales.
 - **Dual-branch prediction:** a feature decoder and a basis-function prediction branch.
 
-The paper evaluates DNBNet on five real-world benchmarks: **USHCN, HumanActivity, StudentLife, PhysioNet, and MIMIC**.
 
 ## Installation
 
@@ -83,22 +79,6 @@ Key DNBNet arguments:
 
 Additional options are defined in `utils/ExpConfigs.py`. Baseline scripts are provided in the other subdirectories of `scripts/`.
 
-## Repository Structure
-
-```text
-DNBNet/
-├── data/                 # Dataset adapters, dependencies, and processed data
-├── exp/                  # Training, validation, and testing
-├── layers/               # Shared neural network layers
-├── models/
-│   └── DNBNet.py         # DNBNet implementation
-├── scripts/
-│   ├── DNBNet/           # Dataset-specific DNBNet scripts
-│   └── globals.sh       # Shared dataset paths and settings
-├── utils/                # Configuration and utilities
-├── main.py               # Experiment entry point
-└── requirements.txt
-```
 
 ## Citation
 
@@ -117,6 +97,3 @@ If you find this work useful, please cite:
 
 Our experiment framework builds on [PyOmniTS](https://github.com/Ladbaby/PyOmniTS). We thank its authors and the authors of the baseline implementations and datasets.
 
-## Contact
-
-For questions, please open a [GitHub issue](https://github.com/hnu-vis/DNBNet/issues) or contact **Rongwen Li** at **lirongwen@hnu.edu.cn**.
