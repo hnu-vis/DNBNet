@@ -8,7 +8,7 @@ Official PyTorch implementation of **DNBNet (Debiased Neural Basis Function Netw
 <img width="1025" height="540" alt="image" src="https://github.com/user-attachments/assets/5df98016-9029-47f9-a9d1-a109bf631533" />
 
 
-DNBNet revisits irregular multivariate time series forecasting from the perspective of temporal basis functions. Nonuniform timestamp sampling can bias conventional basis-response estimates, while predefined basis functions may limit adaptability. DNBNet mainly combines:
+DNBNet revisits irregular multivariate time series forecasting from the perspective of temporal basis functions. Nonuniform timestamp sampling can bias conventional basis-response estimates, while predefined basis functions may limit adaptability. Therefore, DNBNet mainly combines:
 
 - **Density correction:** inverse-density weighting based on kernel density estimation (KDE).
 - **Learnable neural basis functions:** flexible temporal basis functions learned from data.
