@@ -48,7 +48,7 @@ You can cite our work by:
 ```bibtex
 @inproceedings{li2027dnbnet,
   title     = {Rethinking Irregular Time Series Forecasting from the Perspective of Basis Functions},
-  author    = {Li, Rongwen and Chen, Changjian},
+  author    = {Rongwen Li and Changjian Chen},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   year      = {2027}
 }
